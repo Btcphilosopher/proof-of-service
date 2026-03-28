@@ -1,0 +1,24 @@
+# Proof-of-Service Network Node — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Cryptographic primitives (Ed25519 keypairs, HMAC, serialisation)
+cryptography>=41.0.0
+
+# CLI framework
+click>=8.1.0
+
+# Web dashboard and REST API
+flask>=3.0.0
+
+# HTTP client (LND REST backend)
+requests>=2.31.0
+
+# Optional: c-lightning RPC client
+# pyln-client>=23.11  # uncomment if using c-lightning backend
+
+# Optional: async networking (for future asyncio upgrade)
+# aiohttp>=3.9.0
+
+# Standard library modules used (no install needed):
+#   hashlib, hmac, json, sqlite3, socket, threading,
+#   asyncio, uuid, secrets, time, pathlib, dataclasses
